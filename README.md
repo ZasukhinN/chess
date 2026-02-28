@@ -21,25 +21,33 @@
 ## Сборка на Linux (включая WSL)
 
 ### Установка зависимостей (Ubuntu/Debian)
+```bash
 sudo apt update
 sudo apt install build-essential cmake git \
                  libgl1-mesa-dev libglew-dev libglfw3-dev \
                  libx11-dev libxi-dev libxrandr-dev \
                  libxinerama-dev libxcursor-dev libxxf86vm-dev \
                  libsdl2-dev libpng-dev libjpeg-dev
+```
 
 # Клонирование репозитория (если ещё не сделано)
+```
 git clone https://github.com/ZasukhinN/chess.git
 cd chess
+```
 
 # Создание папки для сборки и компиляция
+```
 mkdir build && cd build
 cmake ..
 make
+```
 
 # Запуск игры
 После успешной сборки в папке build появится исполняемый файл chess. Запустите его:
+```
 ./chess
+```
 
 # Управление
 - Клик левой кнопкой мыши по фигуре своего цвета – выбор фигуры (подсвечивается жёлтым).
@@ -47,12 +55,12 @@ make
 - Клик по клетке назначения – перемещение фигуры, если ход допустим правилами.
 
 # Структура проекта
-src/ – исходные файлы:
-  main.cpp – точка входа, инициализация Oxygine
-  game.h/cpp – графический интерфейс, обработка событий, анимация
-  chess_logic.h/cpp – логика шахмат, правила ходов, состояние доски
-CMakeLists.txt – конфигурация сборки
-README.md – этот файл
+- src/ – исходные файлы:
+  - main.cpp – точка входа, инициализация Oxygine
+  - game.h/cpp – графический интерфейс, обработка событий, анимация
+  - chess_logic.h/cpp – логика шахмат, правила ходов, состояние доски
+- CMakeLists.txt – конфигурация сборки
+- README.md – этот файл
 
 # Примечания
 - Вместо текстур фигур используются цветные прямоугольники (синие – белые, красные – чёрные).
