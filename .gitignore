@@ -1,0 +1,36 @@
+# Build directories
+build/
+bin/
+obj/
+cmake-build-*/
+
+# Oxygine specific
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.exp
+
+# IDE files
+*.idea/
+*.vscode/
+*.sln
+*.vcxproj*
+*.user
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
